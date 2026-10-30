@@ -283,6 +283,28 @@ html {
   color: var(--muted);
 }
 
+.news-toggle {
+  font: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 4px 14px;
+  cursor: pointer;
+}
+.news-toggle:hover {
+  border-color: var(--text);
+}
+.news-toggle:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+.news-toggle i {
+  font-size: 11px;
+  margin-left: 4px;
+}
+
 .news-post img {
   width: 100%;
   max-width: 300px;
