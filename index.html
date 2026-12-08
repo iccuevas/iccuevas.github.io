@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Website of Ignacio Cuevas</title>
+  <title>Ignacio Cuevas · Cryptography, MPI-SP</title>
+  <meta name="description" content="Ignacio Cuevas, PhD student in applied cryptography at the Max Planck Institute for Security and Privacy.">
   <script>
     (function () {
       var theme;
@@ -14,261 +15,204 @@
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script>
-  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="192x192"  href="img/android-chrome-192x192.png">
-<link rel="icon" type="image/png" sizes="512x512"  href="img/android-chrome-512x512.png">
-<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-<link rel="manifest" href="img/site.webmanifest">
-<meta name="msapplication-TileColor" content="#ffffff">
-<meta name="msapplication-TileImage" content="img/ms-icon-144x144.png">
-<meta id="theme-color-meta" name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="img/android-chrome-512x512.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+  <link rel="manifest" href="img/site.webmanifest">
+  <meta id="theme-color-meta" name="theme-color" content="#FFFFFF">
+  <script src="script.js" defer></script>
 </head>
-<body class="inter-body">
-  <div class="main">
-    <div>
-      <header class="header">
-        <div class="header-container">
-          <div class="logo">
-            <h1>IC</h1>
-            <p>Ignacio Cuevas</p>
-          </div>
-          <div id="nav">
-            <a href="#about">About</a>
-            <a href="#talks">Talks</a>
-            <a href="#news">News</a>
-          </div>
-          <button id="theme-toggle" class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
-            <span class="switch-thumb" aria-hidden="true">
-              <svg class="icon-sun" viewBox="0 0 24 24" width="13" height="13" fill="none"
-                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="5"/>
-              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
-            </svg>
-            <svg class="icon-moon" viewBox="0 0 24 24" width="13" height="13" fill="none"
-                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-            </svg>
-            </span>
-          </button>
-          <a href="javascript:void(0);"
-            class="icon"
-            onclick="toggleMenu()">
-            <i class="fa fa-bars"></i>
-          </a>
-        </div>
-      </header>
-      <div class="content">
-        <div class="sidebar">
-          <div class="profile">
-            <div class="profile-picture">
-              <img
-                src="img/profile.jpeg"
-                alt="profile-picture"
-              />
-            </div>
-            <h1>Ignacio Cuevas</h1>
-            <p class="email">ignacio.cuevas@mpi-sp.org</p>
-            <div class="social-icons">
-              <a href="https://www.linkedin.com/in/iccuevas/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-              <a href="https://github.com/iccuevas" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="https://orcid.org/0009-0004-1600-285X" target="_blank"><i class="fab fa-orcid"></i></a>
-            </div>
-          </div>
-        </div>
-        <div class="blog">
-        <h1 id="about">About Me</h1>
-		    <p>PhD student at <strong><a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a></strong> under the supervision of <strong><a href="https://cryptojedi.org/">Prof. Dr. Peter Schwabe</a></strong>. Passionate about problem-solving and motivated by exploring new challenges.</p>
-          <h2>Research Interests</h2>
-          <ul>
-            <li style="padding: 2px;">Applied Cryptography;</li>
-            <li style="padding: 2px;">Side-Channel Analysis;</li>
-            <li style="padding: 2px;">Constant-Time Implementations;</li>
-            <li style="padding: 2px;">Formal Verification of Cryptographic Software;</li>
-            <li style="padding: 2px;">High-Assurance Cryptographic Engineering</li>
-          </ul>
-          <h2>Education</h2>
-          <div class="news-post">
-            <div class="post">
-              <p class="date">Aug 2026</p>
-              <p>
-                <strong><a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Licenciatura en Ciencias de la Computación</a></strong>: GPA 9.19
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Dec 2024</p>
-              <p>
-                <strong><a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Analista en Computación</a></strong>: GPA 9.00
-              </p>
-            </div>
-          </div>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
 
-          <h1 id="talks">Talks</h1>
-          <div class="news-post">
-            <div class="post">
-              <p class="date">Mar 2026</p>
-              <p>
-                <a href="https://www.youtube.com/watch?v=0Gdbf9aYrkE"><strong>Formosa Crypto: End-to-end formally verified crypto software</strong></a> at <a href="https://rwc.iacr.org/2026/"><strong>Real-World Crypto 2026</strong></a>.
-              </p>
-            </div>
-          </div>
-
-          <h1 id="news">News</h1>
-          <div class="news-post" id="news-list">
-            <div class="post">
-              <p class="date">Oct 2026</p>
-              <p>
-                Attended <a href="https://formosa-crypto.org/"><strong>Formosa Crypto</strong></a> retreat in Porto, Portugal.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Sep 2026</p>
-              <p>
-                Started my PhD at <a href="https://www.mpi-sp.org/"><strong>Max Planck Institute for Security and Privacy</strong></a> in Bochum, Germany.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Aug 2026</p>
-              <p>
-                Got my <strong><a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Computer Science</a></strong> <i>Licenciatura</i> degree with a GPA: 9.19/10.0.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Mar 2026</p>
-              <p>
-                Attended and gave a talk at <a href="https://rwc.iacr.org/2026/"><strong>Real-World Crypto 2026</strong></a> in Taipei, Taiwan.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Oct 2025</p>
-              <p>
-                Started my internship at <a href="https://signal.org/"><strong>Signal Messenger</strong></a> as a <i>Cryptographic Researcher</i>.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Jul 2025</p>
-              <p>
-                Attended <a href="https://formosa-crypto.org/"><strong>Formosa Crypto</strong></a> retreat in Nancy, France.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Jul 2025</p>
-              <p>
-                Attended <a href="https://summerschool-croatia.cs.ru.nl/2025/"><strong>Summer School on real-world crypto and privacy 2025</strong></a> in Dubrovnik, Croatia.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Mar 2025</p>
-              <p>
-                Attended <a href="https://rwpqc.sandboxaq.com/"><strong>Real-World PQC 2025</strong></a> and <a href="https://rwc.iacr.org/2025/"><strong>Real-World Crypto 2025</strong></a> in Sofia, Bulgaria.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Feb 2025</p>
-              <p>
-                Attended <a href="https://formosa-crypto.org/"><strong>Formosa Crypto</strong></a> retreat in Porto, Portugal.
-              </p>
-            </div>
-            <div class="post">
-              <p class="date">Dec 2024</p>
-              <p>
-                Started my internship at <a href="https://www.mpi-sp.org/"><strong>Max Planck Institute for Security and Privacy</strong></a> in Bochum, Germany as a <i>Cryptographic Engineer</i>.
-              </p>
-            </div>
-            <button type="button" class="news-toggle" id="news-toggle" aria-controls="news-list" aria-expanded="false" hidden>
-              Show all <i class="fas fa-chevron-down"></i>
-            </button>
-          </div>
-        </div>
+  <header class="masthead" id="top">
+    <div class="topline">
+      <p>Bochum, Germany</p>
+      <div class="controls">
+        <button id="theme-toggle" class="text-button" type="button">Dark</button>
       </div>
     </div>
-    <button id="topbutton"><i class="fas fa-arrow-up"></i></button>
-    <footer class="footer">
-      <p>© 2026 My Website. All rights reserved.</p>
-    </footer>
+    <h1>Ignacio Cuevas</h1>
+    <p class="lede">PhD student in cryptography at the Max Planck Institute for Security and Privacy.</p>
+  </header>
+
+  <div class="page">
+    <aside class="rail">
+      <img class="portrait" src="img/profile.jpeg" alt="Portrait of Ignacio Cuevas" width="800" height="800">
+
+      <nav aria-label="Sections">
+        <ol class="index">
+          <li><a href="#about"><span class="num">01</span>About</a></li>
+          <li><a href="#research"><span class="num">02</span>Research</a></li>
+          <li><a href="#education"><span class="num">03</span>Education</a></li>
+          <li><a href="#talks"><span class="num">04</span>Talks</a></li>
+          <li><a href="#news"><span class="num">05</span>News</a></li>
+        </ol>
+      </nav>
+
+      <div class="contact">
+        <p class="email">
+          <a href="mailto:ignacio.cuevas@mpi-sp.org">ignacio.cuevas@mpi-sp.org</a>
+          <button id="copy-email" class="text-button" type="button" data-email="ignacio.cuevas@mpi-sp.org" hidden>Copy</button>
+        </p>
+        <ul class="elsewhere">
+          <li><a href="https://github.com/iccuevas" rel="me noopener" target="_blank">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://orcid.org/0009-0004-1600-285X" rel="me noopener" target="_blank">ORCID <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/iccuevas/" rel="me noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+      <section id="about" aria-labelledby="h-about">
+        <h2 id="h-about"><span class="num">01</span>About</h2>
+        <div class="body">
+          <p class="statement">PhD student at the <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a> under the supervision of <a href="https://cryptojedi.org/">Prof. Dr. Peter Schwabe</a>. Passionate about problem-solving and motivated by exploring new challenges.</p>
+        </div>
+      </section>
+
+      <section id="research" aria-labelledby="h-research">
+        <h2 id="h-research"><span class="num">02</span>Research</h2>
+        <div class="body">
+          <ul class="rows">
+            <li>Applied Cryptography</li>
+            <li>Side-Channel Analysis</li>
+            <li>Constant-Time Implementations</li>
+            <li>Formal Verification of Cryptographic Software</li>
+            <li>High-Assurance Cryptographic Engineering</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="h-education">
+        <h2 id="h-education"><span class="num">03</span>Education</h2>
+        <div class="body">
+          <table class="ledger">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Degree</th><th scope="col">Institution</th><th scope="col">GPA</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="date"><time datetime="2026-08">Aug 2026</time></td>
+                <td class="what"><a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Licenciatura en Ciencias de la Computación</a></td>
+                <td class="where">FAMAF, Universidad Nacional de Córdoba</td>
+                <td class="tag">9.19 / 10</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2024-12">Dec 2024</time></td>
+                <td class="what"><a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Analista en Computación</a></td>
+                <td class="where">FAMAF, Universidad Nacional de Córdoba</td>
+                <td class="tag">9.00 / 10</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="talks" aria-labelledby="h-talks">
+        <h2 id="h-talks"><span class="num">04</span>Talks</h2>
+        <div class="body">
+          <table class="ledger">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Venue</th><th scope="col">Media</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="date"><time datetime="2026-03">Mar 2026</time></td>
+                <td class="what">Formosa Crypto: End-to-end formally verified crypto software</td>
+                <td class="where"><a href="https://rwc.iacr.org/2026/">Real-World Crypto 2026</a>, Taipei</td>
+                <td class="tag"><a href="https://www.youtube.com/watch?v=0Gdbf9aYrkE">Video <span aria-hidden="true">↗</span></a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="news" aria-labelledby="h-news">
+        <h2 id="h-news"><span class="num">05</span>News</h2>
+        <div class="body">
+          <table class="ledger" id="news-table">
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Place</th><th scope="col">Kind</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="date"><time datetime="2026-10">Oct 2026</time></td>
+                <td class="what"><a href="https://formosa-crypto.org/">Formosa Crypto</a> retreat</td>
+                <td class="where">Porto, Portugal</td>
+                <td class="tag">Retreat</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2026-09">Sep 2026</time></td>
+                <td class="what">Started my PhD at the <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a></td>
+                <td class="where">Bochum, Germany</td>
+                <td class="tag">Position</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2026-08">Aug 2026</time></td>
+                <td class="what">Received my <a href="https://www.famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computación/">Computer Science</a> <i>Licenciatura</i> degree, GPA 9.19 / 10</td>
+                <td class="where">Córdoba, Argentina</td>
+                <td class="tag">Degree</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2026-03">Mar 2026</time></td>
+                <td class="what">Attended and gave a talk at <a href="https://rwc.iacr.org/2026/">Real-World Crypto 2026</a></td>
+                <td class="where">Taipei, Taiwan</td>
+                <td class="tag">Conference</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2025-10">Oct 2025</time></td>
+                <td class="what">Started my internship at <a href="https://signal.org/">Signal Messenger</a> as a <i>Cryptographic Researcher</i></td>
+                <td class="where"></td>
+                <td class="tag">Position</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2025-07">Jul 2025</time></td>
+                <td class="what"><a href="https://formosa-crypto.org/">Formosa Crypto</a> retreat</td>
+                <td class="where">Nancy, France</td>
+                <td class="tag">Retreat</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2025-07">Jul 2025</time></td>
+                <td class="what"><a href="https://summerschool-croatia.cs.ru.nl/2025/">Summer School on real-world crypto and privacy 2025</a></td>
+                <td class="where">Dubrovnik, Croatia</td>
+                <td class="tag">School</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2025-03">Mar 2025</time></td>
+                <td class="what"><a href="https://rwpqc.sandboxaq.com/">Real-World PQC 2025</a> and <a href="https://rwc.iacr.org/2025/">Real-World Crypto 2025</a></td>
+                <td class="where">Sofia, Bulgaria</td>
+                <td class="tag">Conference</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2025-02">Feb 2025</time></td>
+                <td class="what"><a href="https://formosa-crypto.org/">Formosa Crypto</a> retreat</td>
+                <td class="where">Porto, Portugal</td>
+                <td class="tag">Retreat</td>
+              </tr>
+              <tr>
+                <td class="date"><time datetime="2024-12">Dec 2024</time></td>
+                <td class="what">Started my internship at the <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a> as a <i>Cryptographic Engineer</i></td>
+                <td class="where">Bochum, Germany</td>
+                <td class="tag">Position</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="more"><button id="news-more" class="text-button" type="button" aria-controls="news-table" aria-expanded="false" hidden></button></p>
+        </div>
+      </section>
+    </main>
   </div>
 
-  <script>
-    function toggleMenu() {
-      var x = document.getElementById("nav");
-      x.classList.toggle("show");
-    }
-
-    // dark mode switch
-    (function () {
-      var root = document.documentElement;
-      var toggle = document.getElementById('theme-toggle');
-      var meta = document.getElementById('theme-color-meta');
-      var barColors = { light: '#ffffff', dark: '#181818' };
-
-      function apply(theme) {
-        root.setAttribute('data-theme', theme);
-        toggle.setAttribute('aria-checked', String(theme === 'dark'));
-        meta.setAttribute('content', barColors[theme]);
-      }
-
-      apply(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-
-      toggle.addEventListener('click', function () {
-        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.classList.add('theme-transition');
-        apply(next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
-        setTimeout(function () { root.classList.remove('theme-transition'); }, 400);
-      });
-
-      // Follow the system setting until the visitor picks a theme themselves
-      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-        var saved;
-        try { saved = localStorage.getItem('theme'); } catch (err) {}
-        if (!saved) apply(e.matches ? 'dark' : 'light');
-      });
-    })();
-
-    // news: show only the most recent items until expanded
-    (function () {
-      var VISIBLE = 4;
-      var list = document.getElementById('news-list');
-      var toggle = document.getElementById('news-toggle');
-      var extra = Array.prototype.slice.call(list.querySelectorAll('.post'), VISIBLE);
-      if (!extra.length) return;
-
-      function setExpanded(expanded) {
-        extra.forEach(function (post) { post.hidden = !expanded; });
-        toggle.setAttribute('aria-expanded', String(expanded));
-        toggle.innerHTML = expanded
-          ? 'Show less <i class="fas fa-chevron-up"></i>'
-          : 'Show all (' + extra.length + ' more) <i class="fas fa-chevron-down"></i>';
-      }
-
-      toggle.hidden = false;
-      setExpanded(false);
-      toggle.addEventListener('click', function () {
-        var expanded = toggle.getAttribute('aria-expanded') !== 'true';
-        setExpanded(expanded);
-        if (!expanded) document.getElementById('news').scrollIntoView({ behavior: 'smooth' });
-      });
-    })();
-
-    // go to top button
-    const backToTopBtn = document.getElementById('topbutton');
-    window.addEventListener('scroll', () => {
-      backToTopBtn.style.display = window.scrollY > 100 ? 'block' : 'none';
-    });
-    backToTopBtn.addEventListener('click', () => {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      });
-    });
-  </script>  
+  <footer class="colophon">
+    <p>© 2026 Ignacio Cuevas</p>
+    <p><a href="#top">Top <span aria-hidden="true">↑</span></a></p>
+  </footer>
 </body>
 </html>
