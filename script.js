@@ -34,12 +34,23 @@
     if (!saved) applyTheme(e.matches ? 'dark' : 'light');
   });
 
+  /* Email. The address is not in the page source: the link carries it XORed
+     with a random key, as hex (the key bytes, then as many encrypted bytes).
+     It is decoded and the mailto: href set here, so harvesters reading the raw
+     HTML find neither the address nor a mailto: link. */
+  var emailLink = document.getElementById('email-link');
+  var emailBytes = emailLink.dataset.email.match(/../g).map(function (h) { return parseInt(h, 16); });
+  var emailKey = emailBytes.splice(0, emailBytes.length / 2);
+  var email = new TextDecoder().decode(new Uint8Array(emailBytes.map(function (b, i) { return b ^ emailKey[i]; })));
+  emailLink.href = 'mailto:' + email;
+  emailLink.textContent = email;
+
   /* Copy email */
   var copyButton = document.getElementById('copy-email');
   if (navigator.clipboard && navigator.clipboard.writeText) {
     copyButton.hidden = false;
     copyButton.addEventListener('click', function () {
-      navigator.clipboard.writeText(copyButton.dataset.email).then(function () {
+      navigator.clipboard.writeText(email).then(function () {
         copyButton.textContent = 'Copied';
         setTimeout(function () { copyButton.textContent = 'Copy'; }, 1500);
       });
